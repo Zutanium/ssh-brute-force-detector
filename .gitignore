@@ -1,0 +1,4 @@
+.DS_Store
+__pycache__/
+alerts_report.json
+alerts_report.csv

@@ -1,0 +1,6 @@
+{
+    "attempts": 3,
+    "window_seconds": 60,
+    "spray_threshold": 2,
+    "distributed_threshold": 2
+}
